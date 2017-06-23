@@ -1,13 +1,14 @@
 How to integrate in your project
 --------------
 
-   1. Add this to your gradle file and sync
+   1. Add this to your gradle file and sync 
 
       ````groovy
         dependencies {
           compile 'com.hbb20:ccp:1.8'
         }
       ````
+      _Check latest version from readme file._
 
    2. Add ccp view to xml layout
    
