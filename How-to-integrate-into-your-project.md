@@ -1,16 +1,13 @@
-How to integrate in your project
---------------
-
-   1. Add this to your gradle file and sync 
+   1. Add this to your Gradle file and sync 
 
       ````groovy
         dependencies {
-          compile 'com.hbb20:ccp:1.8'
+          compile 'com.hbb20:ccp:2.0.3'
         }
       ````
-      _Check latest version from readme file._
+      _*v2.0.3 might not the latest version. Check latest version from [README file](https://github.com/hbb20/CountryCodePickerProject/blob/master/README.md) and use it instead of this._
 
-   2. Add ccp view to xml layout
+   2. Add CCP view to XML layout
    
       ````xml
         <com.hbb20.CountryCodePicker
@@ -19,16 +16,17 @@ How to integrate in your project
           android:layout_height="wrap_content" />
       ````
 
-   3. Add ccp object in Activity / Fragment
+   3. Add CCP object in Activity / Fragment
    
       ````
         CountryCodePicker ccp;
       ````
 
-   4. Bind ccp from layout
+   4. Bind CCP from layout
    
       ````
         ccp = (CountryCodePicker) findViewById(R.id.ccp);
       ````
 
    5. That's it. Run the project and see the results.
+
