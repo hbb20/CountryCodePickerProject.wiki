@@ -19,4 +19,4 @@
    #### Programmatically
      - Use ```` setCountryPreference()```` method.
 - This is how it will be shown in dialog.
-- <img src="https://farm6.staticflickr.com/5686/30982885732_294ee950d7_z.jpg" width="300">
+- <img src="https://farm6.staticflickr.com/5686/30982885732_9e91ede573_b.jpg" width="300">
