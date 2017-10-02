@@ -34,83 +34,83 @@ Scroll down for detailed explanation of each...
 
 ```
 
-**`app:ccp_defaultNameCode="US"`** <br/>
+### **`app:ccp_defaultNameCode="US"`** <br/>
 This is the country which will be set automatically when layout prepared.
 If `auto_detect_country` is enabled, this country will be set in CCP fails to detect country or something goes wrong.
 
-**`app:ccp_defaultLanguage=“FRENCH"`** (Default : ENGLISH) <br/>
+### **`app:ccp_defaultLanguage=“FRENCH"`** (Default : ENGLISH) <br/>
 Your specified default language is loaded when layout is prepared.
 If auto_detect_launguage is enabled, this will be used as fall back language when CCP fails to detect language or detected language is not supported.
 
 
-**`app:ccp_contentColor="@color/custom_color"`** <br/>
+### **`app:ccp_contentColor="@color/custom_color"`** <br/>
 This will change the color of text and down arrow of CCP view.
 
-**`app:ccp_textSize=“20sp"`** <br/>
+### **`app:ccp_textSize=“20sp"`** <br/>
  Changes the size of CCP text. It also changes arrowSize accordingly unless explicitly stated using app:ccp_arrowSize.
 
-**`app:ccp_arrowSize="20dp"`** <br/>
+### **`app:ccp_arrowSize="20dp"`** <br/>
  Specifies the size of downward arrow.
 
-**`app:ccp_customMasterCountries="AD,BT,CL,HT,US,GB,OM,NZ"`** <br/>
+### **`app:ccp_customMasterCountries="AD,BT,CL,HT,US,GB,OM,NZ"`** <br/>
 Sets specified countries as master countries and will list only those countries to select from. If not specified, all the countries from library will be listed. [Read more]
 
-**`app:ccp_countryPreference=“US,NZ"`** <br/>
+### **`app:ccp_countryPreference=“US,NZ"`** <br/>
 Specified countries will be set as preferred countries and will be listed at the top of countries list. [Read more]
 
-**`app:ccp_flagBorderColor="@color/custom_color"`** <br/>
+### **`app:ccp_flagBorderColor="@color/custom_color"`** <br/>
 If you feel like flags are not properly visible because of matching background color, you can give border color to the flag for better appearance. 
 
-**`app:ccp_textGravity=“RIGHT”`** <br/>
+### **`app:ccp_textGravity=“RIGHT”`** <br/>
 When width is “match_parent”, this will decide the gravity of text in CCP view.
 
-**`app:ccp_showNameCode=“false"`** (Default : TRUE) <br/>
+### **`app:ccp_showNameCode=“false"`** (Default : TRUE) <br/>
 Decide whether to show name code on CCP.  Default : TRUE
 
-**`app:ccp_showFlag=“false"`** (Default : TRUE) <br/>
+### **`app:ccp_showFlag=“false"`** (Default : TRUE) <br/>
 Toggles visibility of flag on CCP.
 
-**`app:ccp_showFullName="true"`** <br/>
+### **`app:ccp_showFullName="true"`** <br/>
 To show or hide full name of country on CCP. Default : FALSE
 
-**`app:ccp_clickable=“false"`** (Default : TRUE) <br/>
+### **`app:ccp_clickable=“false"`** (Default : TRUE) <br/>
 Enable / disable click of ccp.
 
-**`app:ccp_showPhoneCode=“false”`** (Default : TRUE) <br/>
+### **`app:ccp_showPhoneCode=“false”`** (Default : TRUE) <br/>
 To show or hide phoneCode from CCP. While using CCP as Country selector rather than Phone Code Picker, you want to remove phone code from CCP view. This will affect phone code of CCP_DIALOG unless specified using app:ccpDialog_showPhoneCode.
 
-**`app:ccp_autoDetectCountry=“false”`** (Default : TRUE) <br/>
+### **`app:ccp_autoDetectCountry=“false”`** (Default : TRUE) <br/>
 If enabled, it will detect country from device and set in CCP as soon as view is rendered. When CCP fails to detect country from device or something goes wrong, it will set your default country (or India, if not specified) as selected country. 
 If disabled, it will load your specified default country (or India, if not specified) in the CCP when view is prepared.
 
 
-**`app:ccp_autoDetectLanguage=“true"`** (Default : FALSE) <br/>
+### **`app:ccp_autoDetectLanguage=“true"`** (Default : FALSE) <br/>
 If enabled, it will detect device language and load CCP for that language. If CCP fails to detect the language or language is not yet supported, it will switch back to the app:ccp_defaultLanguage.  
 
 
-**`app:ccp_autoFormatNumber=“false"`** (Default : TRUE) <br/>
+### **`app:ccp_autoFormatNumber=“false"`** (Default : TRUE) <br/>
 Auto formatter will format the number as user types number in registered editText.
 
-**`app:ccpDialog_keyboardAutoPopup="false"`** (Default : TRUE) <br/>
+### **`app:ccpDialog_keyboardAutoPopup="false"`** (Default : TRUE) <br/>
 Whether to show keyboard for search as soon as dialog for country selection is launched, is decided by this.
 
-**`app:ccpDialog_allowSearch=“false"`** (Default : TRUE) <br/>
+### **`app:ccpDialog_allowSearch=“false"`** (Default : TRUE) <br/>
 This will decide whether to allow search from list of countries. When your custom master list is really short, you might want to remove search option from CCP dialog.
 
-**`app:ccpDialog_showPhoneCode=“false"`** (Default : TRUE or follows  app:ccp_showPhoneCode when specified) <br/>
+### **`app:ccpDialog_showPhoneCode=“false"`** (Default : TRUE or follows  app:ccp_showPhoneCode when specified) <br/>
 While using library as Country Selector, you don’t want to show phone code of countries in list. Normally, setting app:ccp_showPhoneCode as false is sufficient to hide phone code from both, CCP and CCP DIALOG as app:ccpDialog_showPhoneCode follows app:ccp_showPhoneCode by default.
 
-**`app:ccpDialog_showFastScroller=“false"`** (Default: TRUE) <br/>
+### **`app:ccpDialog_showFastScroller=“false"`** (Default: TRUE) <br/>
 This enables / disables fastScroller for the CCP Dialog.
 
-**`app:ccpDialog_fastScroller_bubbleColor=“@color/custom_color"`** <br/>
+### **`app:ccpDialog_fastScroller_bubbleColor=“@color/custom_color"`** <br/>
 When fastScroller is enabled, this will be the background color of Index bubble.
 
-**`app:ccpDialog_fastScroller_handleColor="@color/custom_color"`** <br/>
+### **`app:ccpDialog_fastScroller_handleColor="@color/custom_color"`** <br/>
 When fastScroller is enabled, this will be scroller handle color.
 
-**`app:ccpDialog_fastScroller_bubbleTextAppearance="@style/custom_textAppearance"`** <br/>
+### **`app:ccpDialog_fastScroller_bubbleTextAppearance="@style/custom_textAppearance"`** <br/>
 This will be the textAppearance for bubble text.
 
-**`app:ccpDialog_backgroundColor="@color/custom_color"`** <br/>
-This helps you modify theme of the dialog. This will be the background color for the CCP Dialog. 
+### **`app:ccpDialog_backgroundColor="@color/custom_color"`** <br/>
+This###  helps you modify theme of the dialog. This will be the background color for the CCP Dialog. 
