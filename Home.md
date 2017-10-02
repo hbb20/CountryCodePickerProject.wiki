@@ -13,5 +13,6 @@
 9. [CCP Theme Customization](https://github.com/hbb20/CountryCodePickerProject/wiki/CCP-Theme-Customization)
 10. [CCP Dialog Theme Customization](https://github.com/hbb20/CountryCodePickerProject/wiki/CCP-Dialog-Theme-Customization)
 11. [Read Selected Country](https://github.com/hbb20/CountryCodePickerProject/wiki/Read-Selected-Country-Properties)
-12. [Update Guide to v2](https://github.com/hbb20/CountryCodePickerProject/wiki/Update-Guide-for-v2.0.0)
-13. [Change Log](https://github.com/hbb20/CountryCodePickerProject/wiki/Version-Change-Log)
+12. [XML Properties](https://github.com/hbb20/CountryCodePickerProject/wiki/XML-Properties)
+13. [Update Guide to v2](https://github.com/hbb20/CountryCodePickerProject/wiki/Update-Guide-for-v2.0.0)
+14. [Change Log](https://github.com/hbb20/CountryCodePickerProject/wiki/Version-Change-Log)
