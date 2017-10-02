@@ -1,0 +1,103 @@
+Change log
+--------
+##### version 2.0.3
+- Turkish language support
+- Issue for initial popped status of keyboard for some specific devices irrespective of ccpDialog_keyboardAutoPopup value.
+
+##### version 2.0.2
+- Few countries' name corrected for spanish language 
+- RTL layout [bug](https://github.com/hbb20/CountryCodePickerProject/issues/75) fix for dialog  
+
+##### version 2.0.1
+- Minor bug fix for showing name code
+- Allowed customization of ccpDialog theme by changing colors of background, text and editText.  
+
+##### version 2.0.0 
+*If you are using version lower than 2.0.0 then please read [update guide](https://github.com/hbb20/CountryCodePickerProject/wiki/Update-Guide-for-v2.0.0) before upgrading to v2.0.0.*
+
+- Clear search query "X" button
+- All attributes has prefix of ccp and ccpDialog (to avoid name space clashes) i.e "textSize" is now "ccp_textSize".
+- Few attribute name changes to follow convention 
+    - defaultCode => ccp_default_PhoneCode
+    - hideNameCode => ccp_showNameCode
+    - keyboardAutoPopOnSearch => ccpDialog_keyboardAutoPopup
+    - selectionDialogShowSearch => ccpDialog_allowSearch
+    - ccpClickable => ccp_clickable
+    - ccpSearchBox_showPhoneCode => ccpDialog_showPhoneCode
+- Supports "match_parent" width attribute with text gravity option
+- As you type formatting of carrier number in registerCarrierNumberEditText (Enabled by default)
+- Feature of auto-detect language (disabled by default)
+- Feature of auto-detect country (enabled by default)
+- Validity checker for full number
+- PhoneNumber validity change listener
+- Differentiate countries with "+1" based on area code. Now full number that starts with +1 will set correct country.
+
+
+
+##### version 1.8
+- Fast Scroller with index.
+
+##### version 1.7.9
+- Lightweight: Long lists of countries are moved to xml from java. Now it consumes only minimum runtime memory.
+- Adds missing flags of Sint Maarten and Cayman Islands
+- There were some countries which were visible only when english is selected. This is fixed now and all countries will be appearing for all languages.
+- Now it is easier to add new languages.
+- Countries are now listed in ascending order specific to selected language rather than just English name.
+
+##### version 1.7.8
+- Option to add border to ccp flag. This gives more clarity to flag if flag and background has same or almost similar color.
+- Adds Palestine to country list.
+- Change JAVANESE to INDONESIA
+
+##### version 1.7.7
+- Option to hide phone code. Allows developers to use CCP as Country Selector and not code selector.
+
+##### version 1.7.6
+- Typo fix for "Search...", "Select a country", "Results not found".
+- Now "Results not found" text is shifted to top to avoid it from being hidden under bigger keyboards.
+
+##### version 1.7.5
+- Fixes a problem which was toasting message for disabled search feature
+
+##### version 1.7.4
+- Adds French Guyana, Martinique and Réunion to country list
+
+##### version 1.7.3
+- Adds support for HEBREW
+- Two variants of CHINESE are added CHINESE TRADITIONAL and CHINESE SIMPLIFIED
+- Correct layout for RTL layouts
+- Support to enable/disable click
+- Option to hide search bar from selection dialog
+
+##### version 1.7.1
+- Adds Flag thumbnail
+- Adds option for full country name
+    
+##### version 1.6.1
+- Bug fix for getDefaultCountryCodeAsInt() and getDefaultCountryCodeAsInt()
+
+##### version 1.6
+- Added country change listener
+
+##### version 1.5.1
+- Changed ccp view size when code name is hidden
+
+##### version 1.5
+- Custom master list
+- Custom font
+- Language support
+- Optional KeyboardAutoPopup
+    
+##### version 1.4
+- Country preference
+- Hide country name code option
+- Default country using Country name code
+
+
+##### version 1.2
+   - Support for textSize and arrowSize modification
+    
+
+##### version 0.1.1
+   - First upload with all basic functionalities
+  
