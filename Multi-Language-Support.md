@@ -20,4 +20,4 @@
 
 ### Contribution
 - Google translator was used to translate the name of countries. These translations might not be accurate. If you find any mistake please report an [issue](https://github.com/hbb20/CountryCodePickerProject/issues/new) to correct it or send a pull request.
-- 
+- If you did not find your language, you can add your language easily and help other developers all around the world. [Follow few simple steps](https://github.com/hbb20/CountryCodePickerProject/wiki/Add-New-Language-Support) to add new language.
