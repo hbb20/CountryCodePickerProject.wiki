@@ -1,11 +1,11 @@
 Along with country and phone code selection, CCP offers all features which are required to support full number.
 
-1. [Setup](https://github.com/hbb20/CountryCodePickerProject/wiki/_new#1-setup)
-2. [Auto-Formatting](https://github.com/hbb20/CountryCodePickerProject/wiki/_new#2-auto-formatting)
-3. [Number Validation](https://github.com/hbb20/CountryCodePickerProject/wiki/_new#3-number-validation)
-4. [Number Validity Change Listener](https://github.com/hbb20/CountryCodePickerProject/wiki/_new#4-number-validity-change-listener)
-5. [Load Full Number](https://github.com/hbb20/CountryCodePickerProject/wiki/_new#5-load-full-number)
-6. [Read Full Number](https://github.com/hbb20/CountryCodePickerProject/wiki/_new#6-read-full-number)
+1. [Setup](https://github.com/hbb20/CountryCodePickerProject/wiki/Full-Number-Support#1-setup)
+2. [Auto-Formatting](https://github.com/hbb20/CountryCodePickerProject/wiki/Full-Number-Support#2-auto-formatting)
+3. [Number Validation](https://github.com/hbb20/CountryCodePickerProject/wiki/Full-Number-Support#3-number-validation)
+4. [Number Validity Change Listener](https://github.com/hbb20/CountryCodePickerProject/wiki/Full-Number-Support#4-number-validity-change-listener)
+5. [Load Full Number](https://github.com/hbb20/CountryCodePickerProject/wiki/Full-Number-Support#5-load-full-number)
+6. [Read Full Number](https://github.com/hbb20/CountryCodePickerProject/wiki/Full-Number-Support#6-read-full-number)
 
 **Full Number is concatenation of country code and carrier number**
 i.e. if the country code is _+1_ and carrier number is _469 663 1766_ then the full number will be _+14696631766_ or _14696631766_.
