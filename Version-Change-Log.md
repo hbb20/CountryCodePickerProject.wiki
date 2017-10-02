@@ -1,5 +1,12 @@
 Change log
 --------
+
+##### version 2.0.4
+
+- Ukrainian language support
+- Italian language support
+- Updated libphonenumber library version to 8.8.2
+
 ##### version 2.0.3
 - Turkish language support
 - Issue for initial popped status of keyboard for some specific devices irrespective of ccpDialog_keyboardAutoPopup value.
