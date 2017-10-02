@@ -19,7 +19,7 @@ i.e. if the country code is _+1_ and carrier number is _469 663 1766_ then the f
           compile 'com.hbb20:ccp:2.0.3'
         }
       ````
-      _*v2.0.3 might not the latest version. Check latest version from [README file](https://github.com/hbb20/CountryCodePickerProject/blob/master/README.md) and use it instead of this._
+      _*v2.0.3 might not be the latest version. Check latest version from [README file](https://github.com/hbb20/CountryCodePickerProject/blob/master/README.md) and use it instead of this._
 
    2. Add CCP view and editText of carrier number to XML layout
    
