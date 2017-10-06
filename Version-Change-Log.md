@@ -1,6 +1,10 @@
 Change log
 --------
 
+##### version 2.0.5
+- Adds country "Iceland"
+- Updates country auto detection method and order (1. Locale, 2. Network, 3. SIM).  
+
 ##### version 2.0.4
 
 - Ukrainian language support
