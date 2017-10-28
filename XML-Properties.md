@@ -21,6 +21,7 @@ Scroll down for detailed explanation of each...
 	app:ccp_autoDetectCountry="false"
 	app:ccp_autoDetectLanguage="true"
 	app:ccp_autoFormatNumber=“false"
+        app:ccp_showArrow="false"
 	app:ccpDialog_keyboardAutoPopup="false"
 	app:ccpDialog_allowSearch="false"
 	app:ccpDialog_showPhoneCode=“false"
@@ -30,7 +31,8 @@ Scroll down for detailed explanation of each...
 	app:ccpDialog_fastScroller_bubbleTextAppearance="@style/custom_textAppearance"
 	app:ccpDialog_backgroundColor="@color/custom_color"
 	app:ccpDialog_searchEditTextTint="@color/custom_color"
-	app:ccpDialog_textColor="@color/custom_color"/>
+	app:ccpDialog_textColor="@color/custom_color"
+        app:ccpDialog_showCloseIcon="true"/>
 
 ```
 
@@ -91,6 +93,9 @@ If enabled, it will detect device language and load CCP for that language. If CC
 ### **`app:ccp_autoFormatNumber=“false"`** (Default : TRUE) <br/>
 Auto formatter will format the number as user types number in registered editText.
 
+### **`app:ccp_showArrow="false"`** (Default : TRUE) <br/>
+Set visibility of down arrow on CCP view using app:ccp_showArrow.
+
 ### **`app:ccpDialog_keyboardAutoPopup="false"`** (Default : TRUE) <br/>
 Whether to show keyboard for search as soon as dialog for country selection is launched, is decided by this.
 
@@ -113,4 +118,7 @@ When fastScroller is enabled, this will be scroller handle color.
 This will be the textAppearance for bubble text.
 
 ### **`app:ccpDialog_backgroundColor="@color/custom_color"`** <br/>
-This###  helps you modify theme of the dialog. This will be the background color for the CCP Dialog. 
+This###  helps you modify theme of the dialog. This will be the background color for the CCP Dialog.
+
+### **`app:ccpDialog_showCloseIcon="true"`** <br/>
+If set true, this will add "X" button at top right corner of ccp dialog. Clicking on that button will dismiss the dialog without changing the country selection. 
