@@ -9,7 +9,8 @@
 	    
      #### Read selected country name
 
-	 - To get selected country’s name, use ```` getSelectedCountryName();```` => “India”
+	 - To get selected country’s name in selected language, use ```` getSelectedCountryName();```` => “India” (for english), "भारत" (for hindi)......
+        - To get selected country's English name,  use ```getSelectedCountryEnglishName();``` => "India" (English name, irrespective of selected language)
   
      #### Read selected country name code
 
