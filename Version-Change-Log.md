@@ -8,6 +8,7 @@ Change log
 - Corrects phone code for holy see
 - Fixes crash for turkish language (for some devices)
 - Option to get country's english name irrespective of selected language
+- Corrects Turkey flag
 
 ##### version 2.0.5
 - Adds country "Iceland"
