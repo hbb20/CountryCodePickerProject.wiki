@@ -2,7 +2,7 @@
 
       ````groovy
         dependencies {
-          compile 'com.hbb20:ccp:2.0.6'
+          compile 'com.hbb20:ccp:2.0.7'
         }
       ````
       _*this version might not the latest version. Check latest version from [README file](https://github.com/hbb20/CountryCodePickerProject/blob/master/README.md) and use it instead of this._
