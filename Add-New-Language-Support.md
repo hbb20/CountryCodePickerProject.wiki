@@ -5,7 +5,7 @@ Let’s see. For example, here we want to add support for the Turkish language.
 ### 1. Fork and Clone the project
 ### 2. Prepare resource file
 - Open cloned project in Android Studio
-- Find “src/main/res/raw/a_new_lang_tamplate.xml”. It is a template with list of countries where correct translated names must be replaced.
+- Find “src/main/res/raw/a_new_lang_tamplate.xml”. It is a template with list of countries where correct translated names must be placed.
 - Make a copy of that file in the same folder and name it as “turkish.xml”. This must be the name of language.
 - Now in this turkish.xml, add correct translations where “todo”s are specified. 
 - `ccp_dialog_title` is the title shown on selection list which should be a translation of “Select a country”. 
