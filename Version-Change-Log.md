@@ -1,6 +1,6 @@
 Change log
 --------
-##### version 2.0.6 (Oct 28, 2017)
+##### version 2.0.7 (Oct 28, 2017)
 - Dialog events callback listeners
 - Option to change visibility of down arrow
 - Adds UAE as part of name
