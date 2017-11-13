@@ -14,5 +14,5 @@ FontFamily or TypeFace of CCP view and dialog can be changed in order to match r
 For flexibility, CCP maintains two typefaces. One for CCP view and one for dialog. For ease, it updates both when `ccp.setTypeFace();` is called.
 
 - If you want to use typeface only for dialog's text, use `ccp.setDialogTypeFace()`. 
-- If want to use typeface for CCP view but want to keep dialog's typeface as default then call `ccp.setDialogTypeFace(null);` after  `ccp.setTypeFace(typeFace,customStyle);`
+- If want to use typeface for CCP view but want to keep dialog's typeface as default. SO should call  `ccp.setTypeFace(typeFace,customStyle);` and then `ccp.setDialogTypeFace(null);` 
    
