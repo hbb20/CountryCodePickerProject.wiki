@@ -18,9 +18,12 @@ Scroll down for detailed explanation of each...
 	app:ccp_showFullName="true"
 	app:ccp_clickable="true"
 	app:ccp_showPhoneCode="false"
-	app:ccp_autoDetectCountry="false"
+	app:ccp_autoDetectCountry="true"
+        app:ccp_countryAutoDetectionPref="SIM_ONLY"
 	app:ccp_autoDetectLanguage="true"
 	app:ccp_autoFormatNumber=“false"
+        app:ccp_rememberLastSelection="true"
+        app:ccp_selectionMemoryTag="signupCCP"
         app:ccp_showArrow="false"
 	app:ccpDialog_keyboardAutoPopup="false"
 	app:ccpDialog_allowSearch="false"
@@ -37,6 +40,7 @@ Scroll down for detailed explanation of each...
 ```
 
 ### **`app:ccp_defaultNameCode="US"`** <br/>
+--
 This is the country which will be set automatically when layout prepared.
 If `auto_detect_country` is enabled, this country will be set in CCP fails to detect country or something goes wrong.
 
@@ -81,9 +85,17 @@ Enable / disable click of ccp.
 ### **`app:ccp_showPhoneCode=“false”`** (Default : TRUE) <br/>
 To show or hide phoneCode from CCP. While using CCP as Country selector rather than Phone Code Picker, you want to remove phone code from CCP view. This will affect phone code of CCP_DIALOG unless specified using app:ccpDialog_showPhoneCode.
 
-### **`app:ccp_autoDetectCountry=“false”`** (Default : TRUE) <br/>
-If enabled, it will detect country from device and set in CCP as soon as view is rendered. When CCP fails to detect country from device or something goes wrong, it will set your default country (or India, if not specified) as selected country. 
+### **`app:ccp_autoDetectCountry=“true”`** (Default : FALSE) <br/>
+If enabled, it will detect country from device and set in CCP as soon as view is rendered. When CCP fails to detect country from device or something goes wrong, it will set your default country (or India, if not specified) as selected country. [Read more](https://github.com/hbb20/CountryCodePickerProject/wiki/Auto-detect-country)
+
 If disabled, it will load your specified default country (or India, if not specified) in the CCP when view is prepared.
+
+Before library version 2.1.0, default value was TRUE. That was confusing for many developers
+
+If [ccp_rememberLastSelection](https://github.com/hbb20/CountryCodePickerProject/wiki/Remember-last-selection) is enabled, then it might override auto detected country. 
+
+### **`app:ccp_countryAutoDetectionPref="SIM_ONLY"`** (Default : SIM_NETWORK_LOCALE)
+This decides how to detect country. [Read more](https://github.com/hbb20/CountryCodePickerProject/wiki/Auto-detect-country)
 
 
 ### **`app:ccp_autoDetectLanguage=“true"`** (Default : FALSE) <br/>
@@ -92,6 +104,12 @@ If enabled, it will detect device language and load CCP for that language. If CC
 
 ### **`app:ccp_autoFormatNumber=“false"`** (Default : TRUE) <br/>
 Auto formatter will format the number as user types number in registered editText.
+
+### **`app:ccp_rememberLastSelection="true"`** (Default : FALSE) <br/>
+Remebers last selection when app is restarted. [Read more](https://github.com/hbb20/CountryCodePickerProject/wiki/Remember-last-selection)
+
+### **`app:ccp_selectionMemoryTag="signupCCP"`** <br/>
+Tag name to store selection value in shared pref. [Read more](https://github.com/hbb20/CountryCodePickerProject/wiki/Remember-last-selection)
 
 ### **`app:ccp_showArrow="false"`** (Default : TRUE) <br/>
 Set visibility of down arrow on CCP view using app:ccp_showArrow.
