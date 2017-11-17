@@ -1,0 +1,43 @@
+Options to detect country
+----
+Library uses 3 ways to detect user's location.
+1. Using SIM info
+    - This will detect country from an inserted sim. 
+    - Devices without sim tray will not give expected result
+    - Read more on [official site](https://developer.android.com/reference/android/telephony/TelephonyManager.html#getSimCountryIso()).
+2. Using Network info
+    - This will detect country from connected network's information
+    - Read more in [official site](https://developer.android.com/reference/android/telephony/TelephonyManager.html#getNetworkCountryIso()).
+3. Using Locale
+    - Detect country from device's locale info.
+
+Preference and order of options
+----
+- Library provides flexibility when it comes to order of execution of these options.
+- e.g. "SIM_ONLY" will detect country from sim card. If it fails then ccp will reset to default country.
+- e.g. "SIM_NETWORK" will try from SIM details, if it fails then will try to find from network info then will reset to default country
+- e.g. "SIM_NETWORK_LOCALE" will follow SIM -> NETWORK -> LOCALE order.
+
+> _SIM_NETWORK_LOCALE_ is the default preference 
+
+All available options
+--
+ - SIM_ONLY
+ - NETWORK_ONLY  
+ - LOCALE_ONLY
+ - SIM_NETWORK
+ - NETWORK_SIM
+ - SIM_LOCALE
+ - LOCALE_SIM
+ - NETWORK_LOCALE
+ - LOCALE_NETWORK
+ - SIM_NETWORK_LOCALE
+ - SIM_LOCALE_NETWORK
+ - NETWORK_SIM_LOCALE
+ - NETWORK_LOCALE_SIM
+ - LOCALE_SIM_NETWORK
+ - LOCALE_NETWORK_SIM
+
+>   **ccp_autoDetectCountry** must be enabled to detect country at the time of layout prepartion
+
+>   **ccp_rememeberLastSelection** can override auto detected country by last selected country
