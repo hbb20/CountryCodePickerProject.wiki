@@ -22,6 +22,7 @@ Library uses 3 ways to detect user's location.
 Preference and order of options
 ----
 - Library provides flexibility when it comes to order of execution of these options.
+- Order can be specified with `app:ccp_countryAutoDetectionPref="LOCALE_SIM"`
 - e.g. "SIM_ONLY" will detect country from sim card. If it fails then ccp will reset to default country.
 - e.g. "SIM_NETWORK" will try from SIM details, if it fails then will try to find from network info then will reset to default country
 - e.g. "SIM_NETWORK_LOCALE" will follow SIM -> NETWORK -> LOCALE order.
