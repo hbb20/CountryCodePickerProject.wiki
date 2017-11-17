@@ -4,6 +4,7 @@
     * [Number Validation](https://github.com/hbb20/CountryCodePickerProject/wiki/Full-Number-Support#3-number-validation)
     * [Validity Change Listener](https://github.com/hbb20/CountryCodePickerProject/wiki/Full-Number-Support#4-number-validity-change-listener)
 3. [Use as a Country Selector](https://github.com/hbb20/CountryCodePickerProject/wiki/Use-as-a-Country-Selector)
+4. [Auto detect country](https://github.com/hbb20/CountryCodePickerProject/wiki/Auto-detect-country)
 4. [Country Preference](https://github.com/hbb20/CountryCodePickerProject/wiki/Country-Preference)
 5. [Custom Mater List](https://github.com/hbb20/CountryCodePickerProject/wiki/Custom-Master-Country-List)
 6. [Multi Language Support](https://github.com/hbb20/CountryCodePickerProject/wiki/Multi-Language-Support)
