@@ -1,4 +1,11 @@
-Options to detect country
+CCP can auto detect user's country.
+---
+- It can be enabled by adding XML property `app:ccp_autoDetectCountry="true"` in CCP view
+- Default value of app:ccp_autoDetectCountry is FALSE (Before 2.1.0, it was true which was confusing for many developers)
+- **app:ccp_rememeberLastSelection="true"** can override auto detected country by last selected country
+- _SIM_NETWORK_LOCALE_ is the default preference order
+
+Ways to detect country
 ----
 Library uses 3 ways to detect user's location.
 1. Using SIM info
@@ -11,6 +18,7 @@ Library uses 3 ways to detect user's location.
 3. Using Locale
     - Detect country from device's locale info.
 
+
 Preference and order of options
 ----
 - Library provides flexibility when it comes to order of execution of these options.
@@ -18,7 +26,6 @@ Preference and order of options
 - e.g. "SIM_NETWORK" will try from SIM details, if it fails then will try to find from network info then will reset to default country
 - e.g. "SIM_NETWORK_LOCALE" will follow SIM -> NETWORK -> LOCALE order.
 
-> _SIM_NETWORK_LOCALE_ is the default preference 
 
 All available options
 --
@@ -39,5 +46,3 @@ All available options
  - LOCALE_NETWORK_SIM
 
 >   **ccp_autoDetectCountry** must be enabled to detect country at the time of layout prepartion
-
->   **ccp_rememeberLastSelection** can override auto detected country by last selected country
