@@ -1,5 +1,19 @@
 Change log
 --------
+##### version 2.1.0 (Nov 17, 2017)
+- Introduces countryAutoDetectionPref option (Default: SIM then NETWORK then LOCALE)
+- Now default value for ccp_autoDetectCountry is *false* instead of true.
+- Option to remember last selection.
+- Uses android's port instead of libphonenumber. ([Suggestion](https://github.com/hbb20/CountryCodePickerProject/issues/127))
+
+##### version 2.0.9 (Nov 10, 2017)
+- Adds dutch language support
+- Updates build tool version
+
+##### version 2.0.8 (Nov 1, 2017)
+- Corrects Myanmar flag
+- Applies TypeFace to dialog text as well. [Read wiki.](https://github.com/hbb20/CountryCodePickerProject/wiki/Custom-TypeFace-(FontFamily))
+
 ##### version 2.0.7 (Oct 28, 2017)
 - Dialog events callback listeners
 - Option to change visibility of down arrow
