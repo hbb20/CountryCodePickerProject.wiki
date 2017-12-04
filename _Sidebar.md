@@ -20,4 +20,5 @@
 16. [XML Properties](https://github.com/hbb20/CountryCodePickerProject/wiki/XML-Properties)
 17. [Update Guide to v2](https://github.com/hbb20/CountryCodePickerProject/wiki/Update-Guide-for-v2.0.0)
 18. [Guide to Add New Language Support](https://github.com/hbb20/CountryCodePickerProject/wiki/Add-New-Language-Support)
-19. [Change Log](https://github.com/hbb20/CountryCodePickerProject/wiki/Version-Change-Log)
+19. [Guide to add New Country](https://github.com/hbb20/CountryCodePickerProject/wiki/Guide-to-add-new-country-in-list)
+20. [Change Log](https://github.com/hbb20/CountryCodePickerProject/wiki/Version-Change-Log)
