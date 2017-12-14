@@ -1,5 +1,13 @@
 Change log
 --------
+##### version 2.1.1 (Dec 13, 2017)
+- Opens Country class (Renamed to "CCPCountry" to avoid naming confusion) ([issue#136](https://github.com/hbb20/CountryCodePickerProject/issues/136))
+- Fixes preview in Android Studio 3
+- Auto detects country while typing area code (among multiple countries with code "+1") ([issue#140](https://github.com/hbb20/CountryCodePickerProject/issues/140))
+- Cursor color follows ccpDialog_searchEditTextTint color ([issue#131](https://github.com/hbb20/CountryCodePickerProject/issues/131))
+- Possible fix for crash ([issue#67](https://github.com/hbb20/CountryCodePickerProject/issues/67))
+
+
 ##### version 2.1.0 (Nov 17, 2017)
 - Introduces countryAutoDetectionPref option (Default: SIM then NETWORK then LOCALE)
 - Now default value for ccp_autoDetectCountry is *false* instead of true.
