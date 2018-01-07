@@ -1,5 +1,10 @@
 Change log
 --------
+##### version 2.1.2 (Jan 6, 2018)
+- Adds Punjabi language support [Pull Request](https://github.com/hbb20/CountryCodePickerProject/pull/141) By [Dhruv Bhakta](https://github.com/DBB411)
+- Corrected Arabic translation by [Ahmed Wahdan](https://github.com/WahdanZ)
+- Country name textView, Flag imageView, Arrow imageView are now publicly accessible through getter-setters.  
+
 ##### version 2.1.1 (Dec 13, 2017)
 - Opens Country class (Renamed to "CCPCountry" to avoid naming confusion) ([issue#136](https://github.com/hbb20/CountryCodePickerProject/issues/136))
 - Fixes preview in Android Studio 3
