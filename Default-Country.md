@@ -1,8 +1,8 @@
 ### Default country
 
-   If `ccp_autoDetectCountry` is _disabled_, the **default country** will be set automatically when the layout is prepared. 
-   If `cpp_autoDetectCountry` is _enabled_, the **default country** will be set when CCP fails to detect country or something goes wrong.
-
+- If `cpp_autoDetectCountry` is _enabled_, the **default country** will be set when CCP fails to detect country or something goes wrong.  
+- If `ccp_autoDetectCountry` is _disabled_, the **default country** will be set automatically when the layout is prepared. 
+   
 #### A. Through xml
 Add `app:ccp_defaultNameCode="US"` (replace "US" with your default country name code) to xml layout. Refer <a href="https://github.com/hbb20/CountryCodePickerProject/blob/master/ccp/src/main/res/raw/english.xml">list of countries</a> for name codes.
 
