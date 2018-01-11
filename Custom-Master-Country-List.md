@@ -6,7 +6,7 @@
     - Preferred country list will be a subset of custom master list. If some xyz country is not in custom master list, it won't be added to preferred country list.
    
   - #### Set through xml
-       - add app:ccp_customMasterCountries="US,IN,NZ,BD,PL,RO,ZW" (replace "US,IN,NZ,BD,PL,RO,ZW" by your own country code names) to xml layout. Refer <a href="https://goo.gl/FQjUjA">List of countries</a> for name codes.
+       - add app:ccp_customMasterCountries="US,IN,NZ,BD,PL,RO,ZW" (replace "US,IN,NZ,BD,PL,RO,ZW" by your own country code names) to xml layout. Refer <a href="https://github.com/hbb20/CountryCodePickerProject/blob/master/ccp/src/main/res/raw/a_new_lang_template.xml">List of countries</a> for name codes.
 
 	       ````xml
 	        <com.hbb20.CountryCodePicker
