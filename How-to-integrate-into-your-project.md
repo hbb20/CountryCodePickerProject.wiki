@@ -2,7 +2,14 @@
 
       ````groovy
         dependencies {
-          compile 'com.hbb20:ccp:2.0.8'
+          implementation 'com.hbb20:ccp:2.1.2'
+        }
+      ````
+
+      For gradle version < 3.0.0
+      ````groovy
+        dependencies {
+          compile 'com.hbb20:ccp:2.1.2'
         }
       ````
       _*this version might not the latest version. Check latest version from [README file](https://github.com/hbb20/CountryCodePickerProject/blob/master/README.md) and use it instead of this._
