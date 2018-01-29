@@ -3,6 +3,7 @@ CCP can auto detect user's country.
 - It can be enabled by adding XML property `app:ccp_autoDetectCountry="true"` in CCP view
 - Default value of app:ccp_autoDetectCountry is FALSE (Before 2.1.0, it was true which was confusing for many developers)
 - **app:ccp_rememeberLastSelection="true"** can override auto detected country by last selected country
+- The country is detected at the runtime, so it can not be shown in the Android Studio preview of the layout.
 - _SIM_NETWORK_LOCALE_ is the default preference order
 
 Ways to detect country
