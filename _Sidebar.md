@@ -10,7 +10,7 @@
 6. [Country Preference](https://github.com/hbb20/CountryCodePickerProject/wiki/Country-Preference)
 7. [Custom Mater List](https://github.com/hbb20/CountryCodePickerProject/wiki/Custom-Master-Country-List)
 8. [Exclude Countries](https://github.com/hbb20/CountryCodePickerProject/wiki/Exclude-specific-countries)
-9. [Example phonenumber as hine](https://github.com/hbb20/CountryCodePickerProject/wiki/Example-phone-number-as-edittext-hint)
+9. [Example phonenumber as hint](https://github.com/hbb20/CountryCodePickerProject/wiki/Example-phone-number-as-edittext-hint)
 10. [Multi Language Support](https://github.com/hbb20/CountryCodePickerProject/wiki/Multi-Language-Support)
 11. [Default Country](https://github.com/hbb20/CountryCodePickerProject/wiki/Default-Country)
 12. [Country Selection Listener](https://github.com/hbb20/CountryCodePickerProject/wiki/Country-Change-Listener)
