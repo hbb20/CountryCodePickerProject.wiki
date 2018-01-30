@@ -25,6 +25,8 @@ Scroll down for detailed explanation of each...
         app:ccp_rememberLastSelection="true"
         app:ccp_selectionMemoryTag="signupCCP"
         app:ccp_showArrow="false"
+        app:ccp_hintExampleNumber="true"
+        app:ccp_hintExampleNumberType="FIXED_LINE"
 	app:ccpDialog_keyboardAutoPopup="false"
 	app:ccpDialog_allowSearch="false"
 	app:ccpDialog_showPhoneCode=“false"
@@ -113,6 +115,12 @@ Tag name to store selection value in shared pref. [Read more](https://github.com
 
 ### **`app:ccp_showArrow="false"`** (Default : TRUE) <br/>
 Set visibility of down arrow on CCP view using app:ccp_showArrow.
+
+### **`app:ccp_hintExampleNumber="true"`** (Default : FALSE) <br/>
+When enabled, it will set selected country's example number as the hint of registered carrier number edit text.
+
+### **`app:ccp_hintExampleNumberType="FIXED_LINE"`** (Default : MOBILE) <br/>
+This will define type of phone to use as example number.
 
 ### **`app:ccpDialog_keyboardAutoPopup="false"`** (Default : TRUE) <br/>
 Whether to show keyboard for search as soon as dialog for country selection is launched, is decided by this.
