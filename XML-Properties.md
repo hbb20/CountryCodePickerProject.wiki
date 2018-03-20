@@ -27,6 +27,7 @@ Scroll down for detailed explanation of each...
         app:ccp_showArrow="false"
         app:ccp_hintExampleNumber="true"
         app:ccp_hintExampleNumberType="FIXED_LINE"
+        app:ccp_hintExampleNumberFormat="NATIONAL"
         app:ccp_excludedCountries="in,us,pk"
 	app:ccpDialog_keyboardAutoPopup="false"
 	app:ccpDialog_allowSearch="false"
@@ -122,6 +123,11 @@ When enabled, it will set selected country's example number as the hint of regis
 
 ### **`app:ccp_hintExampleNumberType="FIXED_LINE"`** (Default : MOBILE) <br/>
 This will define type of phone to use as example number.
+
+
+
+### **`app:ccp_hintExampleNumberFormat="NATIONAL"`** (Default : DEFAULT) <br/>
+If you need hint number in National format with leading 0, this should be set to NATIONAL. Seems like, asYouType formatter by google follows National formats.
 
 ### **`app:ccp_excludedCountries="in,us,pk"`** (Default : NONE) <br/>
 Using this, developer can exclude specific countries from the selection list. If you have specified your own custom master list using `app:ccp_customMasterCountries`, then `app:ccp_excludedCountries` **will be ignored**.
