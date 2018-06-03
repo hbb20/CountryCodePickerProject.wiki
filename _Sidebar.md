@@ -24,4 +24,5 @@
 19. [Update Guide to v2](https://github.com/hbb20/CountryCodePickerProject/wiki/Update-Guide-for-v2.0.0)
 20. [Guide to Add New Language Support](https://github.com/hbb20/CountryCodePickerProject/wiki/Add-New-Language-Support)
 21. [Guide to add New Country](https://github.com/hbb20/CountryCodePickerProject/wiki/Guide-to-add-new-country-in-list)
+22. [Change contry names for local project](https://github.com/hbb20/CountryCodePickerProject/wiki/Change-country-names-for-personal-project)
 22. [Change Log](https://github.com/hbb20/CountryCodePickerProject/wiki/Version-Change-Log)
