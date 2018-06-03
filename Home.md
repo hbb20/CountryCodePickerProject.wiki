@@ -1,4 +1,5 @@
 ### Index
+### Index
 1. [How to Integrate into your project](https://github.com/hbb20/CountryCodePickerProject/wiki/How-to-integrate-into-your-project)
 2. [Full Number Support](https://github.com/hbb20/CountryCodePickerProject/wiki/Full-Number-Support)
     * [Auto Formatting](https://github.com/hbb20/CountryCodePickerProject/wiki/Full-Number-Support#2-auto-formatting)
@@ -24,4 +25,5 @@
 19. [Update Guide to v2](https://github.com/hbb20/CountryCodePickerProject/wiki/Update-Guide-for-v2.0.0)
 20. [Guide to Add New Language Support](https://github.com/hbb20/CountryCodePickerProject/wiki/Add-New-Language-Support)
 21. [Guide to add New Country](https://github.com/hbb20/CountryCodePickerProject/wiki/Guide-to-add-new-country-in-list)
-22. [Change Log](https://github.com/hbb20/CountryCodePickerProject/wiki/Version-Change-Log)
+22. [Change contry names for local project](https://github.com/hbb20/CountryCodePickerProject/wiki/Change-country-names-for-personal-project)
+23. [Change Log](https://github.com/hbb20/CountryCodePickerProject/wiki/Version-Change-Log)
