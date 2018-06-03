@@ -1,5 +1,4 @@
 ### Index
-### Index
 1. [How to Integrate into your project](https://github.com/hbb20/CountryCodePickerProject/wiki/How-to-integrate-into-your-project)
 2. [Full Number Support](https://github.com/hbb20/CountryCodePickerProject/wiki/Full-Number-Support)
     * [Auto Formatting](https://github.com/hbb20/CountryCodePickerProject/wiki/Full-Number-Support#2-auto-formatting)
