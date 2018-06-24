@@ -39,7 +39,8 @@ Scroll down for detailed explanation of each...
 	app:ccpDialog_backgroundColor="@color/custom_color"
 	app:ccpDialog_searchEditTextTint="@color/custom_color"
 	app:ccpDialog_textColor="@color/custom_color"
-        app:ccpDialog_showCloseIcon="true"/>
+        app:ccpDialog_showCloseIcon="true"
+        app:ccpDialog_showFlag="false"/>
 
 ```
 
@@ -157,4 +158,7 @@ This will be the textAppearance for bubble text.
 This###  helps you modify theme of the dialog. This will be the background color for the CCP Dialog.
 
 ### **`app:ccpDialog_showCloseIcon="true"`** <br/>
-If set true, this will add "X" button at top right corner of ccp dialog. Clicking on that button will dismiss the dialog without changing the country selection. 
+If set true, this will add "X" button at top right corner of ccp dialog. Clicking on that button will dismiss the dialog without changing the country selection.
+
+### **`app:ccpDialog_showFlag="false"`** <br/>
+If set false, it will remove flag from CCP selection dialog.
