@@ -22,7 +22,7 @@ The color of CCP content can be changed according to the different UI colors.
   - Everytime when textSize is updated, arrowsize will be updated itself. 
   - <img src="https://farm6.staticflickr.com/5743/30296515043_78d70ff6ba_z.jpg" width="300">  
    #### Using XML
-   - Add app:ccp_contentColor property to xml layout
+   - Add app:ccp_textSize property to xml layout
   
       ````xml
         <com.hbb20.CountryCodePicker
@@ -32,7 +32,7 @@ The color of CCP content can be changed according to the different UI colors.
       ````
 
    #### Programmatically
-    - To set textSize programmatically, use ```` setTextSize() ```` method.
+     To set textSize programmatically, use ```setTextSize()``` method.
 
 # Flag Border Color
   - For some UI designs, more clear visibility of flags can be achieved by adding border color. This is helpful for flags which has background matching color. 
