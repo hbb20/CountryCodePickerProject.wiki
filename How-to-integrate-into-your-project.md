@@ -37,3 +37,5 @@
 
    5. That's it. Run the project and see the results.
 
+   6. To blend CCP with your project's theme style, you can modify [CCP Theme](https://github.com/hbb20/CountryCodePickerProject/wiki/CCP-Theme-Customization) and [CCP Dialog Theme](https://github.com/hbb20/CountryCodePickerProject/wiki/CCP-Dialog-Theme-Customization)
+
