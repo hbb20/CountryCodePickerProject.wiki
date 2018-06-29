@@ -93,7 +93,7 @@ ccp.setPhoneNumberValidityChangeListener(new CountryCodePicker.PhoneNumberValidi
 ## 5. Load Full Number
 After [setup](https://github.com/hbb20/CountryCodePickerProject/wiki/_new#1-setup), if you need to load existing full number, i.e. Edit Profile screen where you already have user's full phone number, then `ccp.setFullNumber(existingFullNumber);` should be used. This will auto-detect country & carrier number from full number and load in CCP & carrier number editText.
 
-"+" in beginning of _existingFullNumber_ is optional. "14696641766" or "+14696641766", both will set _US +1_ in CCP and _(469) 664-1766_ in carrier number edittext.
+"+" in beginning of _existingFullNumber_ is optional. "14696641766" or "+14696641766", both will set _US +1_ in CCP and _469-664-1766_ in carrier number edittext.
 
 ## 6. Read Full Number
 After successful [setup](https://github.com/hbb20/CountryCodePickerProject/wiki/_new#1-setup) when the user has entered a number, you can read that full number in 3 different versions.
