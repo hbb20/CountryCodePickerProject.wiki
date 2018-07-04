@@ -10,6 +10,7 @@ By using following properties, you can customize the look of country selection d
  app:ccpDialog_textColor="@color/custom_dialog_text"
  app:ccpDialog_fastScroller_bubbleColor="@color/custom_fastScroller_bubble"
  app:ccpDialog_fastScroller_bubbleTextAppearance="@style/custom_text_appearance"
- app:ccpDialog_fastScroller_handleColor="@color/custom_fastScroller_handle_color" />
+ app:ccpDialog_fastScroller_handleColor="@color/custom_fastScroller_handle_color"
+ app:ccpDialog_showTitle = "false" />
 ```
 
