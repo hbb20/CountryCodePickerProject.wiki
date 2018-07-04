@@ -40,7 +40,8 @@ Scroll down for detailed explanation of each...
 	app:ccpDialog_searchEditTextTint="@color/custom_color"
 	app:ccpDialog_textColor="@color/custom_color"
         app:ccpDialog_showCloseIcon="true"
-        app:ccpDialog_showFlag="false"/>
+        app:ccpDialog_showFlag="false"
+        app:ccpDialog_showTitle="false"/>
 
 ```
 
@@ -162,3 +163,8 @@ If set true, this will add "X" button at top right corner of ccp dialog. Clickin
 
 ### **`app:ccpDialog_showFlag="false"`** <br/>
 If set false, it will remove flag from CCP selection dialog.
+
+
+
+### **`app:ccpDialog_showTitle="false"`** <br/> (Default True)
+If set false, it will remove title from the CCP dialog.
