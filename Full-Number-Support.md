@@ -99,13 +99,13 @@ After [setup](https://github.com/hbb20/CountryCodePickerProject/wiki/_new#1-setu
 After successful [setup](https://github.com/hbb20/CountryCodePickerProject/wiki/_new#1-setup) when the user has entered a number, you can read that full number in 3 different versions.
 
 ```
-//get formatted number i.e "+1 (469) 664-1766"
+//get formatted number i.e "+1 469-664-1766"
 ccp.getFormattedFullNumber();
 
 //get unformatted number i.e. "14696641766"
 ccp,.getFullNumber();
 
-//get unformatted number with suffix "+" i.e "+14696641766"
+//get unformatted number with prefix "+" i.e "+14696641766"
 ccp.getFullNumberWithPlus();
 ```
 
