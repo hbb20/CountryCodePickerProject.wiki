@@ -41,7 +41,8 @@ Scroll down for detailed explanation of each...
 	app:ccpDialog_textColor="@color/custom_color"
         app:ccpDialog_showCloseIcon="true"
         app:ccpDialog_showFlag="false"
-        app:ccpDialog_showTitle="false"/>
+        app:ccpDialog_showTitle="false"
+        app:ccpDialog_initialScrollToSelection="true"/>
 
 ```
 
@@ -168,3 +169,6 @@ If set false, it will remove flag from CCP selection dialog.
 
 ### **`app:ccpDialog_showTitle="false"`** <br/> (Default True)
 If set false, it will remove title from the CCP dialog.
+
+### ***`app:ccpDialog_initialScrollToSelection="true"`** (Default False)
+When set true, ccpDialog will auto scroll to selected country. Note: If selected country is one of the preferred countries then it will not scroll and will show preferred countries from top to avoid user confusion.
