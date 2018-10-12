@@ -170,5 +170,6 @@ If set false, it will remove flag from CCP selection dialog.
 ### **`app:ccpDialog_showTitle="false"`** <br/> (Default True)
 If set false, it will remove title from the CCP dialog.
 
-### ***`app:ccpDialog_initialScrollToSelection="true"`** (Default False)
+### **`app:ccpDialog_initialScrollToSelection="true"`** (Default False)
+Added in version `2.2.3`
 When set true, ccpDialog will auto scroll to selected country. Note: If selected country is one of the preferred countries then it will not scroll and will show preferred countries from top to avoid user confusion.
