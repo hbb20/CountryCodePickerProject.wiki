@@ -96,7 +96,7 @@ After [setup](https://github.com/hbb20/CountryCodePickerProject/wiki/_new#1-setu
 "+" in beginning of _existingFullNumber_ is optional. "14696641766" or "+14696641766", both will set _US +1_ in CCP and _469-664-1766_ in carrier number edittext.
 
 ## 6. Read Full Number
-After successful [setup](https://github.com/hbb20/CountryCodePickerProject/wiki/_new#1-setup) when the user has entered a number, you can read that full number in 3 different versions.
+After successful [setup](https://github.com/hbb20/CountryCodePickerProject/wiki/Full-Number-Support#1-setup) when the user has entered a number, you can read that full number in 3 different versions.
 
 ```
 //get formatted number i.e "+1 469-664-1766"
