@@ -27,5 +27,5 @@
 22. [Guide to add New Country](https://github.com/hbb20/CountryCodePickerProject/wiki/Guide-to-add-new-country-in-list)
 23. [Change contry names for local project](https://github.com/hbb20/CountryCodePickerProject/wiki/Change-country-names-for-personal-project)
 24. [Handle CCP ClickListener Manually](https://github.com/hbb20/CountryCodePickerProject/wiki/Handle-CCP-ClickListener-Manually)
-25. [Custom Dialog Title/Hint/Empty Result ACK](https://github.com/hbb20/CountryCodePickerProject/wiki/Custom-Dialog-Title---Search-Hint---Empty-result-ACK)
-25. [Change Log](https://github.com/hbb20/CountryCodePickerProject/wiki/Version-Change-Log)
+25. [Custom Dialog Title/Hint/Empty Result ACK](https://github.com/hbb20/CountryCodePickerProject/wiki/Custom-Dialog-Title--%7C-Search-Hint-%7C-Empty-result-ACK)
+26. [Change Log](https://github.com/hbb20/CountryCodePickerProject/wiki/Version-Change-Log)
