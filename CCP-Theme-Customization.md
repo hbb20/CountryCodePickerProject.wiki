@@ -66,3 +66,18 @@ The color of CCP content can be changed according to the different UI colors.
 
     #### Programmatically
     - To set textSize programmatically, use ```` setArrowSize() ```` method.
+
+# Custom arrow color
+
+   - If you want to set arrow color other than content color, set specific arrow color using this property. 
+         
+   #### Using XML
+    
+   ````xml
+	      <com.hbb20.CountryCodePicker
+	       android:layout_width="wrap_content"
+	       android:layout_height="wrap_content"
+	       app:ccp_arrowColor="@color/custom_arrow_color"/>                        
+   ````
+   #### Programmatically
+   - To set arrowColor programmatically, use ```` setArrowColor() ```` method.
