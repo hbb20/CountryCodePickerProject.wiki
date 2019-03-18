@@ -7,7 +7,8 @@ Screen after enabling emoji flags,
 - <img src="https://user-images.githubusercontent.com/4918760/54512306-c6d35d80-4921-11e9-9626-cbe3753516dd.png" width="300"> 
 
 ## How to enable
-* Simply add ```app:ccp_useFlagEmoji="true"``` to XML Layout and CCP will start using Flag Emoji.
+* Make sure you are using v2.2.5 or higher.
+* Now simply add ```app:ccp_useFlagEmoji="true"``` to XML Layout and CCP will start using Flag Emoji.
 ```XML
                      <com.hbb20.CountryCodePicker
                       android:id="@+id/ccp"
