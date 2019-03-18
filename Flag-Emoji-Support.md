@@ -29,7 +29,7 @@ Screen after enabling emoji flags,
 
 
 ### Problems with FLAG EMOJI approach
-While we were excited about the approach, we realized following problems. **As per this release, this feature is still in BETA.**
+While we were excited about the approach, we realized following problems. **Right now, this feature is still in BETA.**
 1. If your users are running on older device which does not have emoji support for newly released flag emojis then they will not be rendered correctly.
 2. Emojis are platform specific. So they might not look just the same on devices from different manufacturer. If you are concerned about consistency, you might want to stick with flag images only.
 3. Library artifact still contain flag images. So library size will not be reduced even if you are using emoji flags.
