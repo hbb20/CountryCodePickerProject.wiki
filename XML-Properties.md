@@ -7,6 +7,7 @@ Scroll down for detailed explanation of each...
 	app:ccp_defaultNameCode=“US"
 	app:ccp_defaultLanguage="FRENCH"
 	app:ccp_contentColor="@color/custom_color"
+        app:ccp_arrowColor="@color/custom_arrow_color"
 	app:ccp_textSize="20sp"
 	app:ccp_arrowSize="20dp"
 	app:ccp_customMasterCountries="AD,BT,CL,HT,US,GB,OM,NZ"
@@ -58,6 +59,9 @@ If auto_detect_launguage is enabled, this will be used as fall back language whe
 
 ### **`app:ccp_contentColor="@color/custom_color"`** <br/>
 This will change the color of text and down arrow of CCP view.
+
+### **`app:ccp_arrowColor="@color/custom_arrow_color"`** <br/>
+If you want to set arrow color other than content color, set specific arrow color using this property.
 
 ### **`app:ccp_textSize=“20sp"`** <br/>
  Changes the size of CCP text. It also changes arrowSize accordingly unless explicitly stated using app:ccp_arrowSize.
