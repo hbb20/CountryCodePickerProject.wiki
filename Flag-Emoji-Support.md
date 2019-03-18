@@ -1,4 +1,4 @@
-# Flag Emoji **(BETA)**
+# Flag Emoji Support**(BETA)**
 * Issue [#285](https://github.com/hbb20/CountryCodePickerProject/issues/285) came up with a really exciting idea to use flag emoji instead of flag images. This can reduce the library size and flag style can blend with OS theme.
 
 Screen after enabling emoji flags, 
