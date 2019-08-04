@@ -1,14 +1,7 @@
    1. Add this to your Gradle file and sync 
       ````groovy
         dependencies {
-          implementation 'com.hbb20:ccp:2.2.4'
-        }
-      ````
-
-      For gradle version < 3.0.0
-      ````groovy
-        dependencies {
-          compile 'com.hbb20:ccp:2.2.4'
+          implementation 'com.hbb20:ccp:2.3.0'
         }
       ````
       _*this version might not the latest version. Check latest version from [README file](https://github.com/hbb20/CountryCodePickerProject/blob/master/README.md) and use it instead of this._
