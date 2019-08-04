@@ -1,5 +1,4 @@
    1. Add this to your Gradle file and sync 
-
       ````groovy
         dependencies {
           implementation 'com.hbb20:ccp:2.2.4'
