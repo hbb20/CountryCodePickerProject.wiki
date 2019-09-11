@@ -29,4 +29,4 @@
 24. [Handle CCP ClickListener Manually](https://github.com/hbb20/CountryCodePickerProject/wiki/Handle-CCP-ClickListener-Manually)
 25. [Custom Dialog Title/Hint/Empty Result ACK](https://github.com/hbb20/CountryCodePickerProject/wiki/Custom-Dialog-Title--%7C-Search-Hint-%7C-Empty-result-ACK)
 26. [Flag Emoji Support (BETA)](https://github.com/hbb20/CountryCodePickerProject/wiki/Flag-Emoji-Support)
-27. [Change Log](https://github.com/hbb20/CountryCodePickerProject/wiki/Version-Change-Log)
+27. [Change Log](https://github.com/hbb20/CountryCodePickerProject/blob/master/CHANGELOG.md)
