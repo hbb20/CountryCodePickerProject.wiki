@@ -76,7 +76,7 @@ To disable auto-formatting, add `app:ccp_autoFormatNumber="false"` property to C
 
 
 ## 3. Number Validation
-Once the [setup](https://github.com/hbb20/CountryCodePickerProject/wiki/_new#1-setup) is completed, you can validate entered full-number using `ccp.isValidFullNumber();`. Using this, a developer can keep end user from submitting wrong phone or invalid phone number.
+Once the [setup](https://github.com/hbb20/CountryCodePickerProject/wiki/_new#1-setup) is completed, you can validate entered full-number using `ccp.isValidFullNumber();`. Using this, a developer can keep end user from submitting wrong phone or invalid phone number. This function will return the validation status at the time of calling it. So this can be used when you want to check if valid phone number is entered before submitting the form.
 
 ## 4. Number Validity Change Listener
 Validity Change Listener will get callBack every time validity of entered number changes. 
