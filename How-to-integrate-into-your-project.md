@@ -1,10 +1,10 @@
    1. Add this to your Gradle file and sync 
       ````groovy
         dependencies {
-          implementation 'com.hbb20:ccp:2.3.0'
+          implementation 'com.hbb20:ccp:X.Y.Z'
         }
       ````
-      _*this version might not the latest version. Check latest version from [README file](https://github.com/hbb20/CountryCodePickerProject/blob/master/README.md) and use it instead of this._
+      _*Check latest version from [README file](https://github.com/hbb20/CountryCodePickerProject/blob/master/README.md)._
 
    2. Add CCP view to XML layout
    
