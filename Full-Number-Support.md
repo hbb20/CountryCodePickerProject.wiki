@@ -68,7 +68,7 @@ i.e. if the country code is _+1_ and carrier number is _469 663 1766_ then the f
 
 ## 2. Auto Formatting
 
-Auto formatting will keep carrier number formatted for selected country standerd. When you select country US (+1) and type _4696641777_ in Carrier Edit Text, it will be formatted for US number format _(469) 664-1777_ as you type in.
+Auto formatting will keep carrier number formatted for selected country standard. When you select country US (+1) and type _4696641777_ in Carrier Edit Text, it will be formatted for US number format _469-664-1777_ as you type in.
 
 By default, auto formatting is enabled for registered carrier number editText. So after successful [setup](https://github.com/hbb20/CountryCodePickerProject/wiki/_new#1-setup) , number in _editTextCarrierNumber_ will be auto formatted as you type or load fullNumber in CCP.
 
